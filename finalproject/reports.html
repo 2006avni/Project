@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reports | Personal Finance Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- ================= Chart.js Library ================= -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<h1>📈 Financial Reports</h1>
+
+<p>Analyze Your Income, Expenses and Savings</p>
+
+</header>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">🏠 Home</a></li>
+<li><a href="dashboard.html">📊 Dashboard</a></li>
+<li><a href="transaction.html">➕ Add Transaction</a></li>
+<li><a href="budget.html">💰 Budget</a></li>
+<li><a href="history.html">📋 Transactions</a></li>
+<li><a href="reports.html">📈 Reports</a></li>
+
+</ul>
+
+</nav>
+
+<!-- ================= REPORT SUMMARY ================= -->
+
+<section id="report">
+
+<h2>📊 Monthly Financial Summary</h2>
+
+<div class="report">
+
+<div class="card">
+<h3>Total Income</h3>
+<h2 id="reportIncome">₹0</h2>
+</div>
+
+<div class="card">
+<h3>Total Expense</h3>
+<h2 id="reportExpense">₹0</h2>
+</div>
+
+<div class="card">
+<h3>Total Savings</h3>
+<h2 id="reportSaving">₹0</h2>
+</div>
+
+<div class="card">
+<h3>Highest Expense Category</h3>
+<h2 id="highestExpense">None</h2>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PIE CHART ================= -->
+
+<section class="chart-section">
+
+<h2>🥧 Expense Category Distribution</h2>
+
+<div class="chart-box">
+<canvas id="pieChart"></canvas>
+</div>
+
+</section>
+
+<!-- ================= BAR CHART ================= -->
+
+<section class="chart-section">
+
+<h2>📊 Income vs Expense vs Savings</h2>
+
+<div class="chart-box">
+<canvas id="barChart"></canvas>
+</div>
+
+</section>
+
+<!-- ================= LINE CHART ================= -->
+
+<section class="chart-section">
+
+<h2>📈 Monthly Financial Trend</h2>
+
+<div class="chart-box">
+<canvas id="lineChart"></canvas>
+</div>
+
+</section>
+
+<!-- ================= QUICK NAVIGATION ================= -->
+
+<section class="quick-actions">
+
+<h2>⚡ Quick Navigation</h2>
+
+<div class="action-container">
+
+<a href="dashboard.html" class="action-card">
+<h3>🏠 Dashboard</h3>
+<p>View Summary</p>
+</a>
+
+<a href="transaction.html" class="action-card">
+<h3>➕ Add Transaction</h3>
+<p>Add Income/Expense</p>
+</a>
+
+<a href="budget.html" class="action-card">
+<h3>💰 Budget</h3>
+<p>Manage Budget</p>
+</a>
+
+<a href="history.html" class="action-card">
+<h3>📋 History</h3>
+<p>View Transactions</p>
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= INFO SECTION ================= -->
+
+<section class="summary">
+
+<h2>About Reports</h2>
+
+<p>✔ View total income, expenses, and savings in real time.</p>
+<p>✔ Pie chart shows category-wise expenses.</p>
+<p>✔ Bar chart compares income vs expense vs savings.</p>
+<p>✔ Line chart shows monthly financial trend.</p>
+<p>✔ Data is loaded automatically from Local Storage.</p>
+
+</section>
+
+<!-- ================= BACK BUTTON ================= -->
+
+<div style="text-align:center; margin:30px;">
+
+<button onclick="window.location.href='dashboard.html'">
+
+⬅ Back to Dashboard
+
+</button>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>© 2026 Personal Finance & Budget Management Dashboard</p>
+
+<p>Developed by <strong>AVNI MESHRAM</strong></p>
+
+<p>USN No: <strong>CS25D002</strong></p>
+
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

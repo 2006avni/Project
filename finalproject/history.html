@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transaction History | Personal Finance Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<h1>📋 Transaction History</h1>
+
+<p>View, Search, Edit and Delete Transactions</p>
+
+</header>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">🏠 Home</a></li>
+
+<li><a href="dashboard.html">📊 Dashboard</a></li>
+
+<li><a href="transaction.html">➕ Add Transaction</a></li>
+
+<li><a href="budget.html">💰 Budget</a></li>
+
+<li><a href="history.html">📋 Transactions</a></li>
+
+<li><a href="reports.html">📈 Reports</a></li>
+
+</ul>
+
+</nav>
+
+<!-- ================= SEARCH ================= -->
+
+<section>
+
+<h2>🔍 Search Transactions</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search by Type, Category, Amount or Description">
+
+</section>
+
+<!-- ================= TRANSACTION TABLE ================= -->
+
+<section>
+
+<h2>All Transactions</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Type</th>
+
+<th>Category</th>
+
+<th>Amount</th>
+
+<th>Date</th>
+
+<th>Description</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="transactionTable">
+
+<tr>
+
+<td colspan="7">
+
+No Transactions Available
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- ================= ACTION BUTTONS ================= -->
+
+<section style="text-align:center; margin:30px;">
+
+<button
+id="clearAllBtn">
+
+🗑 Clear All Transactions
+
+</button>
+
+<button
+onclick="window.location.href='dashboard.html'">
+
+🏠 Back to Dashboard
+
+</button>
+
+</section>
+
+<!-- ================= INFORMATION ================= -->
+
+<section class="summary">
+
+<h2>Transaction History</h2>
+
+<p>
+
+✔ Search transactions instantly.
+
+</p>
+
+<p>
+
+✔ Edit any transaction using the Edit button.
+
+</p>
+
+<p>
+
+✔ Delete unwanted transactions.
+
+</p>
+
+<p>
+
+✔ Clear all records when required.
+
+</p>
+
+<p>
+
+✔ All transaction data is stored securely using Local Storage.
+
+</p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 Personal Finance & Budget Management Dashboard
+
+</p>
+
+<p>
+
+Developed by <strong>AVNI MESHRAM</strong>
+
+</p>
+
+<p>
+
+USN No : <strong>CS25D002</strong>
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

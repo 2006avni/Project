@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Personal Finance & Budget Management Dashboard</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1565C0,#42A5F5);
+    color:white;
+}
+
+/* Navigation */
+
+nav{
+    background:#0D47A1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 50px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD54F;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:70px;
+}
+
+.left{
+    width:55%;
+}
+
+.left h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.left p{
+    font-size:22px;
+    line-height:35px;
+    margin-bottom:25px;
+}
+
+.student{
+    background:rgba(255,255,255,0.15);
+    padding:20px;
+    border-radius:10px;
+    margin:25px 0;
+}
+
+.student h2{
+    color:#FFD54F;
+    margin-bottom:10px;
+}
+
+.student h3{
+    margin:8px 0;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#FFD54F;
+    color:black;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+.right{
+    width:35%;
+    text-align:center;
+}
+
+.right h1{
+    font-size:180px;
+}
+
+/* Features */
+
+.features{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.features h2{
+    text-align:center;
+    margin-bottom:35px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#1565C0;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:28px;
+}
+
+/* Footer */
+
+footer{
+    background:#0D47A1;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer p{
+    margin:8px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.left,.right{
+    width:100%;
+}
+
+.right h1{
+    font-size:120px;
+    margin-top:30px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+💰 Finance Manager
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="transaction.html">Add Transaction</a></li>
+
+<li><a href="budget.html">Budget</a></li>
+
+<li><a href="history.html">Transactions</a></li>
+
+<li><a href="reports.html">Reports</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h1>
+
+Personal Finance & Budget Management Dashboard
+
+</h1>
+
+<p>
+
+Welcome to the Personal Finance Dashboard.
+
+This application helps users record income and expenses, manage monthly budgets, monitor savings, search transaction history, and generate financial reports using interactive charts.
+
+</p>
+
+<div class="student">
+
+<h2>Project Information</h2>
+
+<h3>👩 Student Name : AVNI MESHRAM</h3>
+
+<h3>🆔 USN No : CS25D002</h3>
+
+
+
+</div>
+
+<button onclick="window.location.href='dashboard.html'">
+
+🚀 Open Dashboard
+
+</button>
+
+</div>
+
+<div class="right">
+
+<h1>💰📊</h1>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Project Features</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>💵 Income Management</h3>
+
+<p>
+
+Record salary, freelancing, business income and investment details.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💸 Expense Tracking</h3>
+
+<p>
+
+Track expenses such as food, shopping, rent, transport, travel and more.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💰 Budget Planning</h3>
+
+<p>
+
+Set monthly budgets and monitor the remaining balance automatically.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📈 Reports & Charts</h3>
+
+<p>
+
+Analyze your finances with Pie Charts, Bar Charts and Monthly Trend Charts.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Personal Finance & Budget Management Dashboard
+
+</p>
+
+<p>
+
+Developed by <strong>AVNI MESHRAM</strong> | USN: <strong>CS25D002</strong>
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
